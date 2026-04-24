@@ -3,7 +3,7 @@ num = input("Ingrese un numero: ")
 
 deci = float(num)
 
-entero = int(deci)
+entero = int(round(deci))
 
-print(f"\nEntero &2: {entero % 2}")
-print(f"decimal /3: {deci/3}")
+print(f"\nEntero: {entero % 2}")
+print(f"decimal: {deci/3}")

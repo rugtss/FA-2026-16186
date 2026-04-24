@@ -1,0 +1,7 @@
+C:\Users\UPN\Documents\Semana5\FA-2026-16186\SE4-C\obj\Debug\SE4-C.csproj.AssemblyReference.cache
+C:\Users\UPN\Documents\Semana5\FA-2026-16186\SE4-C\obj\Debug\SE4-C.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Documents\Semana5\FA-2026-16186\SE4-C\bin\Debug\SE4-C.exe.config
+C:\Users\UPN\Documents\Semana5\FA-2026-16186\SE4-C\bin\Debug\SE4-C.exe
+C:\Users\UPN\Documents\Semana5\FA-2026-16186\SE4-C\bin\Debug\SE4-C.pdb
+C:\Users\UPN\Documents\Semana5\FA-2026-16186\SE4-C\obj\Debug\SE4-C.exe
+C:\Users\UPN\Documents\Semana5\FA-2026-16186\SE4-C\obj\Debug\SE4-C.pdb

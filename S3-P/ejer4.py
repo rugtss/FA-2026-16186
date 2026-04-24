@@ -1,6 +1,6 @@
 
 import math
-num=float(input("Ingrese numero decimal: "))
+num=float(input("Ingrese nùmero decimal: "))
 
 print(f"\nRaiz cuadrada: {math.sqrt(num)}")
 print(f"Redondeado: {round(num,0)}")

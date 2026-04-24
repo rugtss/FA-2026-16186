@@ -5,4 +5,4 @@ h = s / 3600
 m = (s % 3600) / 60
 sr = s % 60
 
-print(f"\n{round(h)} : {round(m)} : {sr}")
+print(f"Horas: {horas}\nMinuto: {mi}\nResto: {resto}")

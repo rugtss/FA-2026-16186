@@ -16,8 +16,8 @@ namespace SE3_C
             double deci = double.Parse(num);
             int entero = (int)Math.Round(deci); ;
 
-            Console.WriteLine($"\nResto 2: {entero % 2}");
-            Console.WriteLine($"decimal /3: {deci/3}");
+            Console.WriteLine($"\nResto: {entero % 2}");
+            Console.WriteLine($"decimal: {deci/3}");
         }
     }
 }
